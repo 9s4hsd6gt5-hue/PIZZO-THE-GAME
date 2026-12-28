@@ -1,7 +1,7 @@
-// Pizzo the game: funziona anche offline.
+// Controvento: funziona anche offline. Prende il posto di quello di Pizzo the game.
 // Il gioco viene sempre preso dalla rete se c'è (così gli aggiornamenti arrivano subito),
 // altrimenti dall'ultima copia salvata.
-const CACHE = 'pizzo-v1';
+const CACHE = 'controvento-v1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png',
   'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
@@ -12,7 +12,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k !== CACHE && /^(pizzo|controvento)-/.test(k)).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 

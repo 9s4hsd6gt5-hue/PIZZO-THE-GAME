@@ -1,5 +1,5 @@
-# Pizzo the game
+# Controvento
 
-Versione giocabile del gioco (index.html), installabile come app (PWA): manifest.webmanifest, icone in icons/, sw.js per l'uso offline. Il codice sorgente sta nel repository privato regni-di-brumaferro.
+Gioco di ruolo in 3D da giocare nel browser (index.html), installabile come app: manifest.webmanifest, icone in icons/, sw.js per l'uso offline. Luoghi, persone e organizzazioni sono inventati.
 
-Per pubblicarla: Settings > Pages > Deploy from a branch > main / (root).
+Qui prima c'era Pizzo the game: l'ultima versione è nella storia del repository, commit aa112ff.
